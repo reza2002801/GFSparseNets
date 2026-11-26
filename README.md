@@ -1,14 +1,21 @@
-# Regularized MDPs on DAGs — paper reproduction
+# Generative Flow Sparse Networks (GFSparseNet)
+
+Code for **Generative Flow Sparse Networks**, Reza Alvandi, Borna Sayedana, Pierre-Luc Bacon.
+NeurIPS 2026 Workshop on Generative Models.
 
 Reproduces the **HyperGrid** and **Bag** experiments comparing **GFN**
-(trajectory-balance GFlowNet) and **GFSparseNet** (*Generative Flow Sparsenet*),
-using the published [`gfnx`](https://github.com/d-tiapkin/gfnx) and
+(trajectory-balance GFlowNet) and **GFSparseNet**, using the published
+[`gfnx`](https://github.com/d-tiapkin/gfnx) and
 [`maxwshen/gflownet`](https://github.com/maxwshen/gflownet) codebases.
+
+> **Note on β.** The same `beta` is used in the policy/value head (`beta_reg`) and in the
+> trajectory residual (`residual_beta`). The effective Tsallis regularization coefficient in
+> reward units is therefore β² (0.01 on HyperGrid, 0.09 on Bag); see Appendix E of the paper.
 
 ## Setup (anyone)
 
 ```bash
-git clone <this-repo> paper-repro && cd paper-repro
+git clone https://github.com/reza2002801/GFSparseNets.git && cd GFSparseNets
 chmod +x scripts/setup_vendors.sh scripts/reproduce_paper.sh
 ./scripts/setup_vendors.sh
 
@@ -117,3 +124,14 @@ python scripts/compare_repro_match.py        # prints MATCH / MISMATCH per confi
 
 Code in this repository is MIT licensed (see `LICENSE`). The vendored
 `gfnx` and `maxwshen/gflownet` checkouts remain under their upstream licenses.
+
+## Citation
+
+```bibtex
+@inproceedings{alvandi2026gfsparsenet,
+  title     = {Generative Flow Sparse Networks},
+  author    = {Alvandi, Reza and Sayedana, Borna and Bacon, Pierre-Luc},
+  booktitle = {NeurIPS 2026 Workshop on Generative Models},
+  year      = {2026}
+}
+```
