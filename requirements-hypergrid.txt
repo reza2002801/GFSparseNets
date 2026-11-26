@@ -1,0 +1,15 @@
+# HyperGrid stack (JAX / gfnx). Python >= 3.10.
+# After: pip install -e third_party/gfnx[baselines]
+jax>=0.4.27
+jaxlib>=0.4.27
+numpy==1.26.4
+chex
+equinox
+optax
+hydra-core
+omegaconf
+jax_tqdm
+jaxtyping
+networkx
+matplotlib
+tqdm

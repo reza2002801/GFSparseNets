@@ -1,0 +1,55 @@
+# GFSparseNet on the gfnx HyperGrid environment.
+seed: 111
+env_init_seed: 1
+eval_init_seed: 2
+
+num_train_steps: 62500
+num_envs: 16
+
+agent:
+  method: "gfsn"
+  beta_reg: 0.1
+  residual_beta: 0.1
+  use_linear_reward: true
+  tau: 0.3
+  learning_rate: 1e-3
+  logZ_learning_rate: 0.1
+  start_eps: 0.1
+  end_eps: 0.1
+  exploration_steps: 0
+  train_backward: false
+
+network:
+  hidden_size: 128
+  depth: 2
+
+environment:
+  reward: "easy"
+  dim: 4
+  side: 8
+
+metrics:
+  n_rounds: 10
+  batch_size: 1024
+
+logging:
+  track_each: 50
+  eval_each: 500
+  metric_buffer_size: 200000
+  tqdm_print_rate: 20
+  use_writer: false
+  log_dir: null
+  checkpoint_dir: null
+  checkpoint_each: -1
+
+writer:
+  writer_type: null
+  save_locally: false
+  entity: null
+  project: gfnx_hypergrid
+
+hydra:
+  run:
+    dir: ./tmp/${now:%Y-%m-%d}/${now:%H-%M-%S}
+  sweep:
+    dir: ./tmp/${now:%Y-%m-%d}/${now:%H-%M-%S}

@@ -1,0 +1,6 @@
+# Bag stack (PyTorch / maxwshen gflownet). Python >= 3.10.
+# Also needs third_party/maxwshen_gflownet on PYTHONPATH (handled by run_bag.py).
+torch>=2.0
+numpy>=1.22
+tqdm
+matplotlib

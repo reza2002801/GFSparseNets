@@ -1,0 +1,60 @@
+# Python / envs
+.venv/
+.venv*/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets / credentials / personal overrides
+.env
+.env.*
+env_local.sh
+*.pem
+*credentials*
+*token*
+
+# SLURM / runtime logs
+**/logs/*.out
+**/logs/*.err
+**/*.out
+**/*.err
+
+# Heavy training artifacts
+**/*.db
+**/*.sqlite
+**/*.ckpt
+**/*.pt
+**/*.pth
+**/train/model_state*
+**/train/generated_objs*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Zip bundles
+*.zip
+
+# Raw experiment dumps (cluster only)
+results/
+figures/
+**/logs/
+
+# Vendored checkouts (populate via scripts/setup_vendors.sh)
+third_party/gfnx
+third_party/gfnx/
+third_party/maxwshen_gflownet
+third_party/maxwshen_gflownet/
+
+# Local-only paper sources and notes
+paper/
+notes/
+RESULTS_REPORT.md
+
+# Ad hoc scratch
+.claude_sanity/
+scripts/compare_repro_dynamics.py

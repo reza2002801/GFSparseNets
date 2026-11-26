@@ -1,0 +1,10 @@
+# Optional personal overrides (copy to env_local.sh — that file is gitignored).
+# Outsiders do not need this; defaults use ./third_party and the active Python.
+
+# export PAPER_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# export GFNX_PYTHON="$(command -v python)"
+# export GFN_BAG_PYTHON="$(command -v python)"
+# export GFNX_ROOT="${PAPER_ROOT}/third_party/gfnx"
+# export GFNX_VENDOR="${GFNX_ROOT}/baselines"
+# export GFNX_SRC="${GFNX_ROOT}/src"
+# export BAG_VENDOR="${PAPER_ROOT}/third_party/maxwshen_gflownet"
